@@ -1335,5 +1335,2252 @@
       "hybrid": null,
       "rerank": null
     }
+  },
+  {
+    "question": "What does the -n switch of pg_dump select?",
+    "type": "flag",
+    "pages": [
+      "app-pgdump"
+    ],
+    "find": "--schema=pattern",
+    "best_score": 0.9922267198562622,
+    "found": {
+      "word": [
+        "app-pgdump",
+        "app-pgdump",
+        "backup-dump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "meaning": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "hybrid": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does pg_dump --exclude-table-data do?",
+    "type": "flag",
+    "pages": [
+      "app-pgdump"
+    ],
+    "find": "--exclude-table-data=pattern",
+    "best_score": 0.998621940612793,
+    "found": {
+      "word": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "meaning": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "hybrid": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What is --snapshot used for in pg_dump?",
+    "type": "flag",
+    "pages": [
+      "app-pgdump"
+    ],
+    "find": "--snapshot=snapshotname",
+    "best_score": 0.9937229752540588,
+    "found": {
+      "word": [
+        "backup-dump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "meaning": [
+        "app-pgdump",
+        "app-pgdump",
+        "backup-dump",
+        "app-pgdump",
+        "backup-dump"
+      ],
+      "hybrid": [
+        "app-pgdump",
+        "app-pgdump",
+        "backup-dump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "app-pgdump",
+        "app-pgdump",
+        "backup-dump",
+        "backup-dump",
+        "app-pgdump"
+      ]
+    },
+    "rank": {
+      "word": 2,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does --lock-wait-timeout do in pg_dump?",
+    "type": "flag",
+    "pages": [
+      "app-pgdump"
+    ],
+    "find": "--lock-wait-timeout=timeout",
+    "best_score": 0.9989629983901978,
+    "found": {
+      "word": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "backup-dump",
+        "app-pgdump"
+      ],
+      "meaning": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pg-dumpall",
+        "continuous-archiving"
+      ],
+      "hybrid": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "app-pgdump",
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pgdump",
+        "continuous-archiving"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does pg_dump --column-inserts produce?",
+    "type": "flag",
+    "pages": [
+      "app-pgdump"
+    ],
+    "find": "--column-inserts",
+    "best_score": 0.9786309003829956,
+    "found": {
+      "word": [
+        "app-pgdump",
+        "backup-dump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "meaning": [
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pg-dumpall"
+      ],
+      "hybrid": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "backup-dump",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pg-dumpall"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 2,
+      "hybrid": 1,
+      "rerank": 2
+    }
+  },
+  {
+    "question": "What does --serializable-deferrable do in pg_dump?",
+    "type": "flag",
+    "pages": [
+      "app-pgdump"
+    ],
+    "find": "--serializable-deferrable",
+    "best_score": 0.9381574392318726,
+    "found": {
+      "word": [
+        "app-pgdump",
+        "backup-dump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "meaning": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "hybrid": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pgrestore"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What is the -L option of pg_restore for?",
+    "type": "flag",
+    "pages": [
+      "app-pgrestore"
+    ],
+    "find": "--use-list=list-file",
+    "best_score": 0.9969447255134583,
+    "found": {
+      "word": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pgrestore"
+      ],
+      "meaning": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore"
+      ],
+      "hybrid": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does pg_restore --disable-triggers do?",
+    "type": "flag",
+    "pages": [
+      "app-pgrestore"
+    ],
+    "find": "--disable-triggers",
+    "best_score": 0.9996522665023804,
+    "found": {
+      "word": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgdump",
+        "app-pgrestore"
+      ],
+      "meaning": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore"
+      ],
+      "hybrid": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgdump",
+        "app-pgrestore"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does --no-data-for-failed-tables change in pg_restore?",
+    "type": "flag",
+    "pages": [
+      "app-pgrestore"
+    ],
+    "find": "--no-data-for-failed-tables",
+    "best_score": 0.9994778037071228,
+    "found": {
+      "word": [
+        "app-pgrestore",
+        "app-pgdump",
+        "app-pgrestore",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "meaning": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pg-dumpall",
+        "app-pgrestore"
+      ],
+      "hybrid": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore"
+      ],
+      "rerank": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pg-dumpall",
+        "app-pgrestore",
+        "app-pgrestore"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does pg_restore --transaction-size do?",
+    "type": "flag",
+    "pages": [
+      "app-pgrestore"
+    ],
+    "find": "--transaction-size=N",
+    "best_score": 0.9933952689170837,
+    "found": {
+      "word": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgdump",
+        "backup-dump",
+        "app-pgrestore"
+      ],
+      "meaning": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgdump"
+      ],
+      "hybrid": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgdump",
+        "app-pgrestore",
+        "app-pgrestore"
+      ],
+      "rerank": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does --roles-only do in pg_dumpall?",
+    "type": "flag",
+    "pages": [
+      "app-pg-dumpall"
+    ],
+    "find": "--roles-only",
+    "best_score": 0.9984651803970337,
+    "found": {
+      "word": [
+        "backup-dump",
+        "app-pgdump",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pgrestore"
+      ],
+      "meaning": [
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "backup-dump",
+        "app-pg-dumpall",
+        "app-pg-dumpall"
+      ],
+      "hybrid": [
+        "backup-dump",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pg-dumpall"
+      ],
+      "rerank": [
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "backup-dump",
+        "app-pg-dumpall",
+        "app-pg-dumpall"
+      ]
+    },
+    "rank": {
+      "word": 3,
+      "meaning": 1,
+      "hybrid": 2,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does pg_dumpall --no-role-passwords do?",
+    "type": "flag",
+    "pages": [
+      "app-pg-dumpall"
+    ],
+    "find": "--no-role-passwords",
+    "best_score": 0.9996649026870728,
+    "found": {
+      "word": [
+        "app-pgrestore",
+        "app-pgdump",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "backup-dump"
+      ],
+      "meaning": [
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pg-dumpall",
+        "app-pg-dumpall"
+      ],
+      "hybrid": [
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "backup-dump"
+      ],
+      "rerank": [
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pg-dumpall",
+        "app-pg-dumpall"
+      ]
+    },
+    "rank": {
+      "word": 3,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does --exclude-database do in pg_dumpall?",
+    "type": "flag",
+    "pages": [
+      "app-pg-dumpall"
+    ],
+    "find": "--exclude-database=pattern",
+    "best_score": 0.9935675263404846,
+    "found": {
+      "word": [
+        "backup-dump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgrestore",
+        "app-pg-dumpall"
+      ],
+      "meaning": [
+        "app-pgdump",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "hybrid": [
+        "app-pg-dumpall",
+        "backup-dump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pg-dumpall"
+      ],
+      "rerank": [
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ]
+    },
+    "rank": {
+      "word": 5,
+      "meaning": 2,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does the SKIP_LOCKED option of VACUUM do?",
+    "type": "flag",
+    "pages": [
+      "sql-vacuum"
+    ],
+    "find": "SKIP_LOCKED",
+    "best_score": 0.9925225377082825,
+    "found": {
+      "word": [
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum"
+      ],
+      "meaning": [
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum"
+      ],
+      "hybrid": [
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum"
+      ],
+      "rerank": [
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does INDEX_CLEANUP control in VACUUM?",
+    "type": "flag",
+    "pages": [
+      "sql-vacuum"
+    ],
+    "find": "INDEX_CLEANUP",
+    "best_score": 0.9934535026550293,
+    "found": {
+      "word": [
+        "sql-vacuum",
+        "indexes-index-only-scans",
+        "sql-vacuum",
+        "sql-vacuum",
+        "indexes-index-only-scans"
+      ],
+      "meaning": [
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "routine-vacuuming"
+      ],
+      "hybrid": [
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "routine-vacuuming",
+        "sql-vacuum"
+      ],
+      "rerank": [
+        "sql-vacuum",
+        "sql-vacuum",
+        "routine-vacuuming",
+        "sql-vacuum",
+        "sql-vacuum"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does the PARALLEL option of VACUUM do?",
+    "type": "flag",
+    "pages": [
+      "sql-vacuum"
+    ],
+    "find": "PARALLEL",
+    "best_score": 0.9871355891227722,
+    "found": {
+      "word": [
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum"
+      ],
+      "meaning": [
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "routine-vacuuming",
+        "sql-vacuum"
+      ],
+      "hybrid": [
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum"
+      ],
+      "rerank": [
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum",
+        "sql-vacuum"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What is the INCLUDE clause of an index for?",
+    "type": "flag",
+    "pages": [
+      "indexes-index-only-scans"
+    ],
+    "find": "INCLUDE",
+    "best_score": 0.9933487772941589,
+    "found": {
+      "word": [
+        "indexes-index-only-scans",
+        "indexes-index-only-scans",
+        "indexes-multicolumn",
+        "indexes-intro",
+        "indexes-partial"
+      ],
+      "meaning": [
+        "indexes-index-only-scans",
+        "indexes-index-only-scans",
+        "indexes-partial",
+        "indexes-expressional",
+        "indexes-multicolumn"
+      ],
+      "hybrid": [
+        "indexes-index-only-scans",
+        "indexes-multicolumn",
+        "indexes-index-only-scans",
+        "indexes-intro",
+        "indexes-partial"
+      ],
+      "rerank": [
+        "indexes-index-only-scans",
+        "indexes-index-only-scans",
+        "indexes-index-only-scans",
+        "indexes-intro",
+        "indexes-index-only-scans"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does vacuum_freeze_min_age control?",
+    "type": "flag",
+    "pages": [
+      "routine-vacuuming"
+    ],
+    "find": "vacuum_freeze_min_age",
+    "best_score": 0.9919546246528625,
+    "found": {
+      "word": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "sql-vacuum",
+        "sql-vacuum"
+      ],
+      "meaning": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "hybrid": [
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "rerank": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What is vacuum_freeze_table_age for?",
+    "type": "flag",
+    "pages": [
+      "routine-vacuuming"
+    ],
+    "find": "vacuum_freeze_table_age",
+    "best_score": 0.9976855516433716,
+    "found": {
+      "word": [
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming"
+      ],
+      "meaning": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "sql-vacuum"
+      ],
+      "hybrid": [
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "rerank": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does autovacuum_naptime set?",
+    "type": "flag",
+    "pages": [
+      "routine-vacuuming"
+    ],
+    "find": "autovacuum_naptime",
+    "best_score": 0.9925755262374878,
+    "found": {
+      "word": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "meaning": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "hybrid": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "rerank": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does autovacuum_max_workers limit?",
+    "type": "flag",
+    "pages": [
+      "routine-vacuuming"
+    ],
+    "find": "autovacuum_max_workers",
+    "best_score": 0.9866613745689392,
+    "found": {
+      "word": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "meaning": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "hybrid": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "rerank": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What is log_autovacuum_min_duration used for?",
+    "type": "flag",
+    "pages": [
+      "routine-vacuuming"
+    ],
+    "find": "log_autovacuum_min_duration",
+    "best_score": 0.9896529316902161,
+    "found": {
+      "word": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "indexes-partial"
+      ],
+      "meaning": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "hybrid": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "rerank": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does autovacuum_vacuum_scale_factor affect?",
+    "type": "flag",
+    "pages": [
+      "routine-vacuuming"
+    ],
+    "find": "autovacuum_vacuum_scale_factor",
+    "best_score": 0.9917973279953003,
+    "found": {
+      "word": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "meaning": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "hybrid": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "rerank": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "Which value should wal_level have for WAL archiving?",
+    "type": "flag",
+    "pages": [
+      "continuous-archiving"
+    ],
+    "find": "wal_level",
+    "best_score": 0.9329505562782288,
+    "found": {
+      "word": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "app-pgdump",
+        "continuous-archiving"
+      ],
+      "meaning": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "hybrid": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "rerank": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What is restore_command?",
+    "type": "flag",
+    "pages": [
+      "continuous-archiving"
+    ],
+    "find": "restore_command",
+    "best_score": 0.9816493391990662,
+    "found": {
+      "word": [
+        "continuous-archiving",
+        "app-pgrestore",
+        "app-pgrestore",
+        "continuous-archiving",
+        "app-pgrestore"
+      ],
+      "meaning": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore"
+      ],
+      "hybrid": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore"
+      ],
+      "rerank": [
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": null,
+      "hybrid": null,
+      "rerank": null
+    }
+  },
+  {
+    "question": "What does archive_timeout do?",
+    "type": "flag",
+    "pages": [
+      "continuous-archiving"
+    ],
+    "find": "archive_timeout",
+    "best_score": 0.9178725481033325,
+    "found": {
+      "word": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "app-pgdump"
+      ],
+      "meaning": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "app-pgdump",
+        "continuous-archiving"
+      ],
+      "hybrid": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "app-pgdump",
+        "continuous-archiving"
+      ],
+      "rerank": [
+        "app-pgdump",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 2
+    }
+  },
+  {
+    "question": "What is archive_library for?",
+    "type": "flag",
+    "pages": [
+      "continuous-archiving"
+    ],
+    "find": "archive_library",
+    "best_score": 0.5307715535163879,
+    "found": {
+      "word": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "meaning": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "hybrid": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "rerank": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "app-pgrestore",
+        "continuous-archiving"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What does full_page_writes have to do with WAL backups?",
+    "type": "flag",
+    "pages": [
+      "continuous-archiving"
+    ],
+    "find": "full_page_writes",
+    "best_score": 0.988020122051239,
+    "found": {
+      "word": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "meaning": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "hybrid": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "rerank": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What is recovery_target_timeline?",
+    "type": "flag",
+    "pages": [
+      "continuous-archiving"
+    ],
+    "find": "recovery_target_timeline",
+    "best_score": 0.9409797787666321,
+    "found": {
+      "word": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "meaning": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "hybrid": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "rerank": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "ERROR: database is not accepting commands that assign new transaction IDs. What should I do?",
+    "type": "flag",
+    "pages": [
+      "routine-vacuuming"
+    ],
+    "find": "not accepting commands that assign new transaction IDs",
+    "best_score": 0.999517560005188,
+    "found": {
+      "word": [
+        "app-pgrestore",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "meaning": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "app-pg-dumpall",
+        "routine-vacuuming"
+      ],
+      "hybrid": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "rerank": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "app-pgrestore",
+        "routine-vacuuming"
+      ]
+    },
+    "rank": {
+      "word": 2,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "WARNING: database \"mydb\" must be vacuumed within 39985967 transactions. What does it mean?",
+    "type": "flag",
+    "pages": [
+      "routine-vacuuming"
+    ],
+    "find": "must be vacuumed within",
+    "best_score": 0.9960407018661499,
+    "found": {
+      "word": [
+        "sql-vacuum",
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming",
+        "sql-vacuum"
+      ],
+      "meaning": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "hybrid": [
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming"
+      ],
+      "rerank": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "sql-vacuum",
+        "routine-vacuuming"
+      ]
+    },
+    "rank": {
+      "word": 2,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "I get \"role already exists\" while restoring a pg_dumpall script. Is that a problem?",
+    "type": "flag",
+    "pages": [
+      "app-pg-dumpall"
+    ],
+    "find": "role already exists",
+    "best_score": 0.989568293094635,
+    "found": {
+      "word": [
+        "app-pg-dumpall",
+        "app-pgdump",
+        "app-pgrestore",
+        "backup-dump",
+        "app-pg-dumpall"
+      ],
+      "meaning": [
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pg-dumpall"
+      ],
+      "hybrid": [
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "backup-dump",
+        "app-pg-dumpall",
+        "app-pgrestore"
+      ],
+      "rerank": [
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pg-dumpall"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "My restore with --clean shows \"does not exist\" errors. How do I stop them?",
+    "type": "flag",
+    "pages": [
+      "app-pgrestore",
+      "app-pgdump",
+      "app-pg-dumpall"
+    ],
+    "find": "does not exist",
+    "best_score": 0.9534029364585876,
+    "found": {
+      "word": [
+        "app-pgrestore",
+        "app-pg-dumpall",
+        "app-pgrestore",
+        "backup-dump",
+        "app-pgrestore"
+      ],
+      "meaning": [
+        "app-pg-dumpall",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore"
+      ],
+      "hybrid": [
+        "app-pg-dumpall",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore",
+        "app-pgrestore"
+      ],
+      "rerank": [
+        "app-pgrestore",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pg-dumpall",
+        "app-pgrestore"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "How do I make psql stop at the first error when restoring a SQL dump?",
+    "type": "flag",
+    "pages": [
+      "backup-dump"
+    ],
+    "find": "ON_ERROR_STOP",
+    "best_score": 0.9981901049613953,
+    "found": {
+      "word": [
+        "backup-dump",
+        "app-pgdump",
+        "backup-dump",
+        "backup-dump",
+        "app-pgdump"
+      ],
+      "meaning": [
+        "backup-dump",
+        "backup-dump",
+        "app-pgdump",
+        "app-pgrestore",
+        "app-pg-dumpall"
+      ],
+      "hybrid": [
+        "backup-dump",
+        "backup-dump",
+        "backup-dump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "backup-dump",
+        "backup-dump",
+        "app-pgdump",
+        "app-pg-dumpall",
+        "app-pgdump"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "Will people be locked out of the app while I'm taking a backup?",
+    "type": "concept",
+    "pages": [
+      "app-pgdump"
+    ],
+    "find": "does not block other users",
+    "best_score": 0.004964487161487341,
+    "found": {
+      "word": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "meaning": [
+        "app-pgdump",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "app-pgdump"
+      ],
+      "hybrid": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "rerank": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ]
+    },
+    "rank": {
+      "word": null,
+      "meaning": 1,
+      "hybrid": null,
+      "rerank": null
+    }
+  },
+  {
+    "question": "I just reloaded everything and now my queries are crawling. What did I forget?",
+    "type": "concept",
+    "pages": [
+      "backup-dump",
+      "app-pgrestore"
+    ],
+    "find": "useful statistics",
+    "best_score": 0.00012027493357891217,
+    "found": {
+      "word": [
+        "indexes-partial",
+        "app-pgdump",
+        "indexes-intro",
+        "indexes-partial",
+        "indexes-index-only-scans"
+      ],
+      "meaning": [
+        "app-pgdump",
+        "app-pgrestore",
+        "routine-reindex",
+        "app-pg-dumpall",
+        "backup-dump"
+      ],
+      "hybrid": [
+        "app-pgdump",
+        "indexes-partial",
+        "app-pgrestore",
+        "app-pgdump",
+        "routine-reindex"
+      ],
+      "rerank": [
+        "indexes-index-only-scans",
+        "continuous-archiving",
+        "indexes-partial",
+        "indexes-partial",
+        "indexes-intro"
+      ]
+    },
+    "rank": {
+      "word": null,
+      "meaning": 2,
+      "hybrid": 3,
+      "rerank": null
+    }
+  },
+  {
+    "question": "Can I use a backup to move my data to a later release of Postgres?",
+    "type": "concept",
+    "pages": [
+      "backup-dump",
+      "app-pgdump"
+    ],
+    "find": "newer",
+    "best_score": 0.9000295996665955,
+    "found": {
+      "word": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "backup-file"
+      ],
+      "meaning": [
+        "app-pgdump",
+        "backup-file",
+        "continuous-archiving",
+        "continuous-archiving",
+        "backup-dump"
+      ],
+      "hybrid": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "rerank": [
+        "backup-file",
+        "continuous-archiving",
+        "continuous-archiving",
+        "backup-dump",
+        "app-pgdump"
+      ]
+    },
+    "rank": {
+      "word": null,
+      "meaning": 1,
+      "hybrid": null,
+      "rerank": 4
+    }
+  },
+  {
+    "question": "Is there a way to make my backup take up less space?",
+    "type": "concept",
+    "pages": [
+      "backup-dump",
+      "app-pgdump"
+    ],
+    "find": "compress",
+    "best_score": 0.3150567412376404,
+    "found": {
+      "word": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "meaning": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "hybrid": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "routine-vacuuming",
+        "continuous-archiving"
+      ],
+      "rerank": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "backup-file",
+        "continuous-archiving",
+        "continuous-archiving"
+      ]
+    },
+    "rank": {
+      "word": null,
+      "meaning": null,
+      "hybrid": null,
+      "rerank": null
+    }
+  },
+  {
+    "question": "How can I copy the raw data folder with only a short outage?",
+    "type": "concept",
+    "pages": [
+      "backup-file"
+    ],
+    "find": "rsync",
+    "best_score": 0.01358343381434679,
+    "found": {
+      "word": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump"
+      ],
+      "meaning": [
+        "backup-file",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "hybrid": [
+        "backup-file",
+        "app-pg-dumpall",
+        "continuous-archiving",
+        "app-pgdump",
+        "continuous-archiving"
+      ],
+      "rerank": [
+        "continuous-archiving",
+        "backup-file",
+        "continuous-archiving",
+        "backup-file",
+        "app-pgdump"
+      ]
+    },
+    "rank": {
+      "word": null,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 2
+    }
+  },
+  {
+    "question": "Why did saving data get slower after I added a bunch of indexes?",
+    "type": "concept",
+    "pages": [
+      "indexes-intro"
+    ],
+    "find": "adds overhead",
+    "best_score": 0.04936514049768448,
+    "found": {
+      "word": [
+        "indexes-index-only-scans",
+        "indexes-index-only-scans",
+        "indexes-multicolumn",
+        "indexes-partial",
+        "indexes-intro"
+      ],
+      "meaning": [
+        "indexes-intro",
+        "routine-reindex",
+        "indexes-intro",
+        "indexes-partial",
+        "app-pg-dumpall"
+      ],
+      "hybrid": [
+        "indexes-intro",
+        "indexes-partial",
+        "indexes-partial",
+        "indexes-index-only-scans",
+        "sql-vacuum"
+      ],
+      "rerank": [
+        "indexes-index-only-scans",
+        "indexes-intro",
+        "indexes-index-only-scans",
+        "indexes-expressional",
+        "indexes-multicolumn"
+      ]
+    },
+    "rank": {
+      "word": 5,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 2
+    }
+  },
+  {
+    "question": "Can users still save changes while I'm building a new index?",
+    "type": "concept",
+    "pages": [
+      "indexes-intro"
+    ],
+    "find": "are blocked until the index build is finished",
+    "best_score": 0.01581289991736412,
+    "found": {
+      "word": [
+        "indexes-index-only-scans",
+        "indexes-multicolumn",
+        "indexes-index-only-scans",
+        "indexes-partial",
+        "indexes-intro"
+      ],
+      "meaning": [
+        "indexes-intro",
+        "routine-reindex",
+        "indexes-intro",
+        "continuous-archiving",
+        "indexes-partial"
+      ],
+      "hybrid": [
+        "indexes-intro",
+        "indexes-partial",
+        "indexes-partial",
+        "indexes-index-only-scans",
+        "indexes-partial"
+      ],
+      "rerank": [
+        "indexes-intro",
+        "indexes-multicolumn",
+        "routine-reindex",
+        "indexes-intro",
+        "indexes-partial"
+      ]
+    },
+    "rank": {
+      "word": 5,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "My index stays large even though I keep deleting old entries. Why?",
+    "type": "concept",
+    "pages": [
+      "routine-reindex"
+    ],
+    "find": "completely empty",
+    "best_score": 0.12828797101974487,
+    "found": {
+      "word": [
+        "indexes-index-only-scans",
+        "indexes-multicolumn",
+        "indexes-index-only-scans",
+        "indexes-partial",
+        "indexes-intro"
+      ],
+      "meaning": [
+        "routine-reindex",
+        "indexes-intro",
+        "indexes-index-only-scans",
+        "indexes-partial",
+        "indexes-intro"
+      ],
+      "hybrid": [
+        "indexes-intro",
+        "indexes-index-only-scans",
+        "indexes-index-only-scans",
+        "indexes-index-only-scans",
+        "indexes-partial"
+      ],
+      "rerank": [
+        "indexes-intro",
+        "routine-reindex",
+        "indexes-partial",
+        "routine-vacuuming",
+        "indexes-index-only-scans"
+      ]
+    },
+    "rank": {
+      "word": null,
+      "meaning": 1,
+      "hybrid": null,
+      "rerank": 2
+    }
+  },
+  {
+    "question": "Can I forbid duplicate values among active records only, and still allow them among old ones?",
+    "type": "concept",
+    "pages": [
+      "indexes-partial"
+    ],
+    "find": "unique index over a subset",
+    "best_score": 0.000872655538842082,
+    "found": {
+      "word": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "indexes-partial",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "meaning": [
+        "routine-vacuuming",
+        "app-pgdump",
+        "app-pgdump",
+        "routine-vacuuming",
+        "app-pgdump"
+      ],
+      "hybrid": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "indexes-partial",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "rerank": [
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "routine-vacuuming",
+        "indexes-partial"
+      ]
+    },
+    "rank": {
+      "word": 3,
+      "meaning": null,
+      "hybrid": 3,
+      "rerank": 5
+    }
+  },
+  {
+    "question": "Should I combine several columns in one index, or keep them separate?",
+    "type": "concept",
+    "pages": [
+      "indexes-multicolumn"
+    ],
+    "find": "sparingly",
+    "best_score": 0.9680719971656799,
+    "found": {
+      "word": [
+        "indexes-multicolumn",
+        "indexes-index-only-scans",
+        "indexes-multicolumn",
+        "indexes-intro",
+        "indexes-index-only-scans"
+      ],
+      "meaning": [
+        "indexes-multicolumn",
+        "indexes-multicolumn",
+        "indexes-multicolumn",
+        "indexes-partial",
+        "indexes-index-only-scans"
+      ],
+      "hybrid": [
+        "indexes-multicolumn",
+        "indexes-multicolumn",
+        "indexes-index-only-scans",
+        "indexes-index-only-scans",
+        "indexes-intro"
+      ],
+      "rerank": [
+        "indexes-multicolumn",
+        "indexes-multicolumn",
+        "indexes-multicolumn",
+        "indexes-index-only-scans",
+        "indexes-expressional"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "What happens if the place where I keep my log copies runs out of room?",
+    "type": "concept",
+    "pages": [
+      "continuous-archiving"
+    ],
+    "find": "runs out of space",
+    "best_score": 0.005054702516645193,
+    "found": {
+      "word": [
+        "continuous-archiving",
+        "indexes-partial",
+        "continuous-archiving",
+        "routine-vacuuming",
+        "routine-vacuuming"
+      ],
+      "meaning": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving"
+      ],
+      "hybrid": [
+        "continuous-archiving",
+        "routine-vacuuming",
+        "continuous-archiving",
+        "continuous-archiving",
+        "routine-vacuuming"
+      ],
+      "rerank": [
+        "continuous-archiving",
+        "continuous-archiving",
+        "continuous-archiving",
+        "backup-file",
+        "continuous-archiving"
+      ]
+    },
+    "rank": {
+      "word": 1,
+      "meaning": 1,
+      "hybrid": 1,
+      "rerank": 1
+    }
+  },
+  {
+    "question": "If loading my SQL script breaks midway, how can I make it all or nothing?",
+    "type": "concept",
+    "pages": [
+      "backup-dump"
+    ],
+    "find": "fully rolled back",
+    "best_score": 0.00604351656511426,
+    "found": {
+      "word": [
+        "app-pg-dumpall",
+        "app-pgdump",
+        "continuous-archiving",
+        "app-pg-dumpall",
+        "app-pgdump"
+      ],
+      "meaning": [
+        "app-pg-dumpall",
+        "backup-dump",
+        "backup-dump",
+        "sql-vacuum",
+        "backup-dump"
+      ],
+      "hybrid": [
+        "app-pg-dumpall",
+        "backup-dump",
+        "backup-dump",
+        "app-pg-dumpall",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "app-pg-dumpall",
+        "app-pgrestore",
+        "app-pgdump",
+        "app-pg-dumpall",
+        "app-pg-dumpall"
+      ]
+    },
+    "rank": {
+      "word": null,
+      "meaning": 2,
+      "hybrid": 2,
+      "rerank": null
+    }
+  },
+  {
+    "question": "How do I give sorting operations more memory?",
+    "type": "none",
+    "pages": [],
+    "find": "",
+    "best_score": 0.00036394415656104684,
+    "found": {
+      "word": [
+        "indexes-types",
+        "indexes-intro",
+        "indexes-types",
+        "indexes-types",
+        "indexes-types"
+      ],
+      "meaning": [
+        "indexes-partial",
+        "app-pgrestore",
+        "indexes-intro",
+        "indexes-index-only-scans",
+        "sql-vacuum"
+      ],
+      "hybrid": [
+        "indexes-intro",
+        "app-pgrestore",
+        "indexes-types",
+        "app-pg-dumpall",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "indexes-index-only-scans",
+        "indexes-intro",
+        "indexes-types",
+        "app-pgrestore",
+        "app-pgdump"
+      ]
+    },
+    "rank": {
+      "word": null,
+      "meaning": null,
+      "hybrid": null,
+      "rerank": null
+    }
+  },
+  {
+    "question": "How can each user be limited to seeing only their own rows?",
+    "type": "none",
+    "pages": [],
+    "find": "",
+    "best_score": 0.0002955166855826974,
+    "found": {
+      "word": [
+        "app-pgrestore",
+        "routine-vacuuming",
+        "app-pgdump",
+        "routine-vacuuming",
+        "sql-vacuum"
+      ],
+      "meaning": [
+        "indexes-index-only-scans",
+        "indexes-index-only-scans",
+        "indexes-partial",
+        "indexes-partial",
+        "indexes-partial"
+      ],
+      "hybrid": [
+        "indexes-index-only-scans",
+        "app-pgdump",
+        "routine-vacuuming",
+        "sql-vacuum",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "app-pgdump",
+        "indexes-index-only-scans",
+        "indexes-index-only-scans",
+        "indexes-index-only-scans",
+        "routine-vacuuming"
+      ]
+    },
+    "rank": {
+      "word": null,
+      "meaning": null,
+      "hybrid": null,
+      "rerank": null
+    }
+  },
+  {
+    "question": "How do I link two tables so that orders must belong to a real customer?",
+    "type": "none",
+    "pages": [],
+    "find": "",
+    "best_score": 0.0009252579766325653,
+    "found": {
+      "word": [
+        "app-pgdump",
+        "app-pgdump",
+        "app-pgdump",
+        "indexes-partial",
+        "routine-vacuuming"
+      ],
+      "meaning": [
+        "app-pgdump",
+        "app-pgdump",
+        "indexes-partial",
+        "app-pgrestore",
+        "app-pgdump"
+      ],
+      "hybrid": [
+        "app-pgdump",
+        "app-pgdump",
+        "indexes-partial",
+        "indexes-partial",
+        "app-pgdump"
+      ],
+      "rerank": [
+        "indexes-partial",
+        "indexes-partial",
+        "sql-vacuum",
+        "app-pgrestore",
+        "app-pgdump"
+      ]
+    },
+    "rank": {
+      "word": null,
+      "meaning": null,
+      "hybrid": null,
+      "rerank": null
+    }
+  },
+  {
+    "question": "How do I rank search results when users type words into a search box?",
+    "type": "none",
+    "pages": [],
+    "find": "",
+    "best_score": 0.003432072466239333,
+    "found": {
+      "word": [
+        "indexes-index-only-scans",
+        "app-pgrestore",
+        "app-pg-dumpall",
+        "app-pgdump",
+        "indexes-types"
+      ],
+      "meaning": [
+        "indexes-intro",
+        "indexes-types",
+        "indexes-types",
+        "indexes-expressional",
+        "indexes-types"
+      ],
+      "hybrid": [
+        "indexes-index-only-scans",
+        "indexes-expressional",
+        "indexes-multicolumn",
+        "indexes-intro",
+        "indexes-types"
+      ],
+      "rerank": [
+        "indexes-expressional",
+        "indexes-types",
+        "indexes-intro",
+        "indexes-index-only-scans",
+        "indexes-partial"
+      ]
+    },
+    "rank": {
+      "word": null,
+      "meaning": null,
+      "hybrid": null,
+      "rerank": null
+    }
   }
 ]
