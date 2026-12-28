@@ -4,11 +4,11 @@ from fastapi import FastAPI, HTTPException, Request
 from pydantic import BaseModel, ConfigDict, Field
 
 from evalrag.db import create_pool
-from evalrag.generation.answer import answer_question
 from evalrag.generation.gemini import GenerationError, generate
 from evalrag.ingestion.embedder import embed_passages, embed_query
 from evalrag.ingestion.store import ingest_document
 from evalrag.ingestion.tokens import count_tokens
+from evalrag.pipeline import ask as run_ask
 from evalrag.retrieval.reranker import rerank_scores
 from evalrag.retrieval.search import hybrid_search
 
@@ -71,12 +71,9 @@ async def search(body: SearchRequest, request: Request):
 
 @app.post("/ask")
 async def ask(body: AskRequest, request: Request):
-    async def search(question: str):
-        return await hybrid_search(
-            request.app.state.pool, question, embed_query, rerank=rerank_scores
-        )
-
     try:
-        return await answer_question(body.question, search, generate)
+        return await run_ask(
+            request.app.state.pool, body.question, embed_query, rerank_scores, generate
+        )
     except GenerationError as error:
         raise HTTPException(status_code=502, detail=str(error)) from error
