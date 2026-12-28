@@ -1,12 +1,14 @@
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI, Request
+from fastapi import FastAPI, HTTPException, Request
 from pydantic import BaseModel, ConfigDict, Field
 
 from evalrag.db import create_pool
+from evalrag.generation.gemini import GenerationError, generate
 from evalrag.ingestion.embedder import embed_passages, embed_query
 from evalrag.ingestion.store import ingest_document
 from evalrag.ingestion.tokens import count_tokens
+from evalrag.pipeline import ask as run_ask
 from evalrag.retrieval.reranker import rerank_scores
 from evalrag.retrieval.search import hybrid_search
 
@@ -39,6 +41,12 @@ class SearchRequest(BaseModel):
     limit: int = Field(default=5, ge=1, le=20)
 
 
+class AskRequest(BaseModel):
+    model_config = ConfigDict(strict=True, str_strip_whitespace=True)
+
+    question: str = Field(min_length=1, max_length=1000)
+
+
 @app.get("/health")
 async def health(request: Request):
     async with request.app.state.pool.connection() as conn:
@@ -59,3 +67,13 @@ async def search(body: SearchRequest, request: Request):
     return await hybrid_search(
         request.app.state.pool, body.query, embed_query, body.limit, rerank=rerank_scores
     )
+
+
+@app.post("/ask")
+async def ask(body: AskRequest, request: Request):
+    try:
+        return await run_ask(
+            request.app.state.pool, body.question, embed_query, rerank_scores, generate
+        )
+    except GenerationError as error:
+        raise HTTPException(status_code=502, detail=str(error)) from error
