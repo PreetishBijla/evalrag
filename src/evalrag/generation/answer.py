@@ -3,8 +3,9 @@ import asyncio
 import os
 import re
 
-# Below this rerank score the model is not called. A first guess: tune it in Phase 5.
-MIN_SCORE = float(os.getenv("MIN_RERANK_SCORE", "0.01"))
+# Below this rerank score the model is not called. Chosen on eval/questions.jsonl,
+# see docs/FAILURE_ANALYSIS.md.
+MIN_SCORE = float(os.getenv("MIN_RERANK_SCORE", "0.05"))
 NOT_FOUND = "NOT_IN_DOCS"
 REFUSAL = "I couldn't find that in the documentation I have."
 
