@@ -69,7 +69,7 @@ async def hybrid_search(
     if rerank and found:  # slow, so no connection is held and it runs in a thread
         values = await asyncio.to_thread(rerank, query, [rows[i][3] for i in found])
         scores = dict(zip(found, values))
-        found.sort(key=scores.get, reverse=True)
+        found.sort(key=scores.get, reverse=False)
 
     def position(ranking: list[int], chunk_id: int) -> int | None:
         return ranking.index(chunk_id) + 1 if chunk_id in ranking else None
