@@ -28,3 +28,8 @@ def test_structure_survives():
 def test_page_title_stays_in_every_heading_path():
     paths = [path for path, _ in split_sections(html_to_markdown(PAGE))]
     assert paths == [["pg_dump"], ["pg_dump", "Options"]]
+
+
+def test_site_menu_bullet_does_not_leak_into_first_heading():
+    page = PAGE.replace("<p>site menu</p>", "<ul><li>Home</li></ul>")
+    assert "- pg_dump" not in html_to_markdown(page)
