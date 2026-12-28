@@ -1,0 +1,30 @@
+{"question": "What does --no-owner do when I run pg_restore?", "type": "flag", "pages": ["app-pgrestore"], "find": "Do not output commands to set ownership"}
+{"question": "Which pg_restore option uses several parallel jobs?", "type": "flag", "pages": ["app-pgrestore"], "find": "--jobs=number-of-jobs"}
+{"question": "If pg_restore fails halfway, how do I avoid a half-restored database?", "type": "concept", "pages": ["app-pgrestore"], "find": "no changes are applied"}
+{"question": "With pg_restore, I want my tables back but none of the rows. How?", "type": "concept", "pages": ["app-pgrestore"], "find": "--schema-only"}
+{"question": "How do I leave a table out of a dump?", "type": "flag", "pages": ["app-pgdump"], "find": "--exclude-table=pattern"}
+{"question": "What does -Fc mean in pg_dump?", "type": "flag", "pages": ["app-pgdump", "backup-dump"], "find": "custom-format"}
+{"question": "What is --globals-only for in pg_dumpall?", "type": "flag", "pages": ["app-pg-dumpall", "backup-dump"], "find": "--globals-only"}
+{"question": "What does pg_dump --inserts change?", "type": "flag", "pages": ["app-pgdump"], "find": "--inserts"}
+{"question": "What does the CONCURRENTLY option of REINDEX change about locking?", "type": "flag", "pages": ["routine-reindex"], "find": "SHARE UPDATE EXCLUSIVE"}
+{"question": "What does VACUUM FULL do?", "type": "flag", "pages": ["sql-vacuum", "routine-vacuuming"], "find": "VACUUM FULL"}
+{"question": "What is autovacuum_freeze_max_age?", "type": "flag", "pages": ["routine-vacuuming"], "find": "autovacuum_freeze_max_age"}
+{"question": "What is archive_command used for?", "type": "flag", "pages": ["continuous-archiving"], "find": "archive_command"}
+{"question": "Why does my table stay big after I delete lots of rows?", "type": "concept", "pages": ["routine-vacuuming", "sql-vacuum"], "find": "reclaim"}
+{"question": "How can I save the users and roles of the whole server, not just one database?", "type": "concept", "pages": ["app-pg-dumpall", "backup-dump"], "find": "roles"}
+{"question": "Can I just copy the database files while the server is running?", "type": "concept", "pages": ["backup-file"], "find": "must be shut down"}
+{"question": "How do I recover my database to how it was at a particular moment yesterday?", "type": "concept", "pages": ["continuous-archiving"], "find": "point-in-time"}
+{"question": "My dump file is too large for the disk's file size limit. What can I do?", "type": "concept", "pages": ["backup-dump"], "find": "split"}
+{"question": "How do I speed up searches that ignore upper and lower case?", "type": "concept", "pages": ["indexes-expressional"], "find": "lower(col1)"}
+{"question": "Most of my queries only look at unpaid orders. Can I index just those rows?", "type": "concept", "pages": ["indexes-partial"], "find": "unbilled"}
+{"question": "Does the column order matter when one index covers two columns?", "type": "concept", "pages": ["indexes-multicolumn"], "find": "leftmost"}
+{"question": "Which kind of index suits a huge table where values grow along with insert order?", "type": "concept", "pages": ["indexes-types"], "find": "well-correlated"}
+{"question": "Which index type should I use to search inside arrays?", "type": "concept", "pages": ["indexes-types"], "find": "inverted indexes"}
+{"question": "When can a query be answered from the index without reading the table?", "type": "concept", "pages": ["indexes-index-only-scans"], "find": "index-only scan"}
+{"question": "Why would a very old database stop accepting new transactions?", "type": "concept", "pages": ["routine-vacuuming"], "find": "wraparound"}
+{"question": "How do I set up connection pooling?", "type": "none", "pages": [], "find": ""}
+{"question": "How do I partition a table by date?", "type": "none", "pages": [], "find": ""}
+{"question": "How do I enable SSL for client connections?", "type": "none", "pages": [], "find": ""}
+{"question": "How do I write a trigger function in PL/pgSQL?", "type": "none", "pages": [], "find": ""}
+{"question": "How do I read the output of EXPLAIN ANALYZE?", "type": "none", "pages": [], "find": ""}
+{"question": "How do I bake a chocolate cake?", "type": "none", "pages": [], "find": ""}

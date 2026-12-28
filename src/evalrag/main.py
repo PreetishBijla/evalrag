@@ -1,6 +1,7 @@
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
 
 from evalrag.db import create_pool
@@ -24,7 +25,12 @@ async def lifespan(app: FastAPI):
         await pool.close()
 
 
-app = FastAPI(title="EvalRAG", lifespan=lifespan)
+class UTF8JSONResponse(JSONResponse):
+    # Windows PowerShell 5.1 misreads UTF-8 unless the header names it.
+    media_type = "application/json; charset=utf-8"
+
+
+app = FastAPI(title="EvalRAG", lifespan=lifespan, default_response_class=UTF8JSONResponse)
 
 
 class IngestRequest(BaseModel):

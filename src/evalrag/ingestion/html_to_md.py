@@ -56,6 +56,8 @@ class _Converter(HTMLParser):
             role = "title"
         elif attrs.get("id") == "docContent":
             role = "content"
+        elif not self.inside("content"):
+            pass  # site menus must not leave a bullet behind for the first heading
         elif tag == "pre":
             self.flush()
             self.text, role = "", "pre"
