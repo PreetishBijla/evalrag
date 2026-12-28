@@ -11,3 +11,11 @@ def _model():
 
 def embed_passages(texts: list[str]) -> list[list[float]]:
     return _model().encode(texts, normalize_embeddings=True).tolist()
+
+
+# bge models expect this instruction on questions, but not on stored passages.
+QUERY_PREFIX = "Represent this sentence for searching relevant passages: "
+
+
+def embed_query(text: str) -> list[float]:
+    return embed_passages([QUERY_PREFIX + text])[0]
