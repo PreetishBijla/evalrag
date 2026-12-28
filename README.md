@@ -50,7 +50,7 @@ flowchart TD
     V --> M["Reciprocal Rank Fusion"]
     W --> M
     M --> RR["Rerank 20, keep 5"]
-    RR --> T{"Best score at least 0.05?"}
+    RR --> T{"Best score at least 0.001?"}
     T -->|"no"| NO["Refuse"]
     T -->|"yes"| LLM["Gemini answers from the 5 chunks"]
     LLM --> S{"Answer in the sources?"}
@@ -91,14 +91,14 @@ off-topic question gets: *I couldn't find that in the documentation I have.*
 
 ## Evaluation
 
-30 questions over 15 documentation pages, 24 of them answerable.
+80 questions over 15 documentation pages, 70 of them answerable.
 
-| Method | hit@1 | hit@5 | MRR |
-|---|---|---|---|
-| Word search | 62% | 83% | 0.72 |
-| Meaning search | 88% | 100% | 0.92 |
-| Hybrid (RRF) | 75% | 96% | 0.83 |
-| Hybrid + reranker | 83% | 100% | 0.89 |
+| Method | hit@1 | hit@5 | MRR | hit@1, flags (44) | hit@1, everyday wording (26) |
+|---|---|---|---|---|---|
+| Word search | 64% | 84% | 0.72 | 82% | 35% |
+| Meaning search | 86% | 96% | 0.90 | 93% | 73% |
+| Hybrid (RRF) | 79% | 91% | 0.84 | 93% | 54% |
+| Hybrid + reranker | 77% | 93% | 0.83 | 91% | 54% |
 
 Meaning search alone did better than the full hybrid pipeline on this set. The
 reasons and the limits of these numbers are in
