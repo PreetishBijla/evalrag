@@ -6,7 +6,7 @@ import re
 
 # Below this rerank score the model is not called. Chosen on eval/questions.jsonl,
 # see docs/FAILURE_ANALYSIS.md.
-MIN_SCORE = float(os.getenv("MIN_RERANK_SCORE", "0.05"))
+MIN_SCORE = float(os.getenv("MIN_RERANK_SCORE", "0.001"))
 log = logging.getLogger(__name__)
 
 NOT_FOUND = "NOT_IN_DOCS"

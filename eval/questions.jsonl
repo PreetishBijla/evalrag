@@ -28,3 +28,53 @@
 {"question": "How do I write a trigger function in PL/pgSQL?", "type": "none", "pages": [], "find": ""}
 {"question": "How do I read the output of EXPLAIN ANALYZE?", "type": "none", "pages": [], "find": ""}
 {"question": "How do I bake a chocolate cake?", "type": "none", "pages": [], "find": ""}
+{"question": "What does the -n switch of pg_dump select?", "type": "flag", "pages": ["app-pgdump"], "find": "--schema=pattern"}
+{"question": "What does pg_dump --exclude-table-data do?", "type": "flag", "pages": ["app-pgdump"], "find": "--exclude-table-data=pattern"}
+{"question": "What is --snapshot used for in pg_dump?", "type": "flag", "pages": ["app-pgdump"], "find": "--snapshot=snapshotname"}
+{"question": "What does --lock-wait-timeout do in pg_dump?", "type": "flag", "pages": ["app-pgdump"], "find": "--lock-wait-timeout=timeout"}
+{"question": "What does pg_dump --column-inserts produce?", "type": "flag", "pages": ["app-pgdump"], "find": "--column-inserts"}
+{"question": "What does --serializable-deferrable do in pg_dump?", "type": "flag", "pages": ["app-pgdump"], "find": "--serializable-deferrable"}
+{"question": "What is the -L option of pg_restore for?", "type": "flag", "pages": ["app-pgrestore"], "find": "--use-list=list-file"}
+{"question": "What does pg_restore --disable-triggers do?", "type": "flag", "pages": ["app-pgrestore"], "find": "--disable-triggers"}
+{"question": "What does --no-data-for-failed-tables change in pg_restore?", "type": "flag", "pages": ["app-pgrestore"], "find": "--no-data-for-failed-tables"}
+{"question": "What does pg_restore --transaction-size do?", "type": "flag", "pages": ["app-pgrestore"], "find": "--transaction-size=N"}
+{"question": "What does --roles-only do in pg_dumpall?", "type": "flag", "pages": ["app-pg-dumpall"], "find": "--roles-only"}
+{"question": "What does pg_dumpall --no-role-passwords do?", "type": "flag", "pages": ["app-pg-dumpall"], "find": "--no-role-passwords"}
+{"question": "What does --exclude-database do in pg_dumpall?", "type": "flag", "pages": ["app-pg-dumpall"], "find": "--exclude-database=pattern"}
+{"question": "What does the SKIP_LOCKED option of VACUUM do?", "type": "flag", "pages": ["sql-vacuum"], "find": "SKIP_LOCKED"}
+{"question": "What does INDEX_CLEANUP control in VACUUM?", "type": "flag", "pages": ["sql-vacuum"], "find": "INDEX_CLEANUP"}
+{"question": "What does the PARALLEL option of VACUUM do?", "type": "flag", "pages": ["sql-vacuum"], "find": "PARALLEL"}
+{"question": "What is the INCLUDE clause of an index for?", "type": "flag", "pages": ["indexes-index-only-scans"], "find": "INCLUDE"}
+{"question": "What does vacuum_freeze_min_age control?", "type": "flag", "pages": ["routine-vacuuming"], "find": "vacuum_freeze_min_age"}
+{"question": "What is vacuum_freeze_table_age for?", "type": "flag", "pages": ["routine-vacuuming"], "find": "vacuum_freeze_table_age"}
+{"question": "What does autovacuum_naptime set?", "type": "flag", "pages": ["routine-vacuuming"], "find": "autovacuum_naptime"}
+{"question": "What does autovacuum_max_workers limit?", "type": "flag", "pages": ["routine-vacuuming"], "find": "autovacuum_max_workers"}
+{"question": "What is log_autovacuum_min_duration used for?", "type": "flag", "pages": ["routine-vacuuming"], "find": "log_autovacuum_min_duration"}
+{"question": "What does autovacuum_vacuum_scale_factor affect?", "type": "flag", "pages": ["routine-vacuuming"], "find": "autovacuum_vacuum_scale_factor"}
+{"question": "Which value should wal_level have for WAL archiving?", "type": "flag", "pages": ["continuous-archiving"], "find": "wal_level"}
+{"question": "What is restore_command?", "type": "flag", "pages": ["continuous-archiving"], "find": "restore_command"}
+{"question": "What does archive_timeout do?", "type": "flag", "pages": ["continuous-archiving"], "find": "archive_timeout"}
+{"question": "What is archive_library for?", "type": "flag", "pages": ["continuous-archiving"], "find": "archive_library"}
+{"question": "What does full_page_writes have to do with WAL backups?", "type": "flag", "pages": ["continuous-archiving"], "find": "full_page_writes"}
+{"question": "What is recovery_target_timeline?", "type": "flag", "pages": ["continuous-archiving"], "find": "recovery_target_timeline"}
+{"question": "ERROR: database is not accepting commands that assign new transaction IDs. What should I do?", "type": "flag", "pages": ["routine-vacuuming"], "find": "not accepting commands that assign new transaction IDs"}
+{"question": "WARNING: database \"mydb\" must be vacuumed within 39985967 transactions. What does it mean?", "type": "flag", "pages": ["routine-vacuuming"], "find": "must be vacuumed within"}
+{"question": "I get \"role already exists\" while restoring a pg_dumpall script. Is that a problem?", "type": "flag", "pages": ["app-pg-dumpall"], "find": "role already exists"}
+{"question": "My restore with --clean shows \"does not exist\" errors. How do I stop them?", "type": "flag", "pages": ["app-pgrestore", "app-pgdump", "app-pg-dumpall"], "find": "does not exist"}
+{"question": "How do I make psql stop at the first error when restoring a SQL dump?", "type": "flag", "pages": ["backup-dump"], "find": "ON_ERROR_STOP"}
+{"question": "Will people be locked out of the app while I'm taking a backup?", "type": "concept", "pages": ["app-pgdump"], "find": "does not block other users"}
+{"question": "I just reloaded everything and now my queries are crawling. What did I forget?", "type": "concept", "pages": ["backup-dump", "app-pgrestore"], "find": "useful statistics"}
+{"question": "Can I use a backup to move my data to a later release of Postgres?", "type": "concept", "pages": ["backup-dump", "app-pgdump"], "find": "newer"}
+{"question": "Is there a way to make my backup take up less space?", "type": "concept", "pages": ["backup-dump", "app-pgdump"], "find": "compress"}
+{"question": "How can I copy the raw data folder with only a short outage?", "type": "concept", "pages": ["backup-file"], "find": "rsync"}
+{"question": "Why did saving data get slower after I added a bunch of indexes?", "type": "concept", "pages": ["indexes-intro"], "find": "adds overhead"}
+{"question": "Can users still save changes while I'm building a new index?", "type": "concept", "pages": ["indexes-intro"], "find": "are blocked until the index build is finished"}
+{"question": "My index stays large even though I keep deleting old entries. Why?", "type": "concept", "pages": ["routine-reindex"], "find": "completely empty"}
+{"question": "Can I forbid duplicate values among active records only, and still allow them among old ones?", "type": "concept", "pages": ["indexes-partial"], "find": "unique index over a subset"}
+{"question": "Should I combine several columns in one index, or keep them separate?", "type": "concept", "pages": ["indexes-multicolumn"], "find": "sparingly"}
+{"question": "What happens if the place where I keep my log copies runs out of room?", "type": "concept", "pages": ["continuous-archiving"], "find": "runs out of space"}
+{"question": "If loading my SQL script breaks midway, how can I make it all or nothing?", "type": "concept", "pages": ["backup-dump"], "find": "fully rolled back"}
+{"question": "How do I give sorting operations more memory?", "type": "none", "pages": [], "find": ""}
+{"question": "How can each user be limited to seeing only their own rows?", "type": "none", "pages": [], "find": ""}
+{"question": "How do I link two tables so that orders must belong to a real customer?", "type": "none", "pages": [], "find": ""}
+{"question": "How do I rank search results when users type words into a search box?", "type": "none", "pages": [], "find": ""}
