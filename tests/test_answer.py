@@ -47,3 +47,9 @@ def test_parse_skips_thoughts_and_counts_their_tokens():
         }
     )
     assert (reply.text, reply.prompt_tokens, reply.completion_tokens) == ("Hi", 3, 3)
+
+
+def test_invented_citations_are_removed_from_the_text():
+    result, _ = ask(0.9, "Use -T [1, 7], not -t [9]. In SQL, tags[2] and `x [3]` stay.")
+    assert result["answer"] == "Use -T [1], not -t. In SQL, tags[2] and `x [3]` stay."
+    assert [s["number"] for s in result["sources"]] == [1]
