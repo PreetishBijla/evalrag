@@ -5,21 +5,89 @@
 A Retrieval-Augmented Generation backend that answers questions about PostgreSQL
 from its documentation. Written in plain Python, without LangChain or LlamaIndex.
 
-## How it works
+## Architecture
 
-**Ingestion:** split pages by heading, pack them into token-limited chunks, embed
-them with `bge-small-en-v1.5` and store them in Postgres. Unchanged chunks are
-skipped when a page is ingested again.
+```mermaid
+flowchart LR
+    U["Client"] --> API["FastAPI app"]
+    L["load_docs.py"] -->|"POST /ingest"| API
+    API --> E["Embedding model<br/>bge-small, local"]
+    API --> R["Reranker<br/>cross-encoder, local"]
+    API --> G["Gemini API"]
+    API --> DB[("Postgres + pgvector<br/>chunks, cache, logs")]
+```
 
-**Answering:**
+One database holds the vectors, the full-text index, the cache and the logs.
 
-1. Check the semantic cache.
-2. Run meaning search (pgvector, HNSW) and word search (full-text, GIN).
-3. Merge the two lists with Reciprocal Rank Fusion.
-4. Rerank the top 20 with a cross-encoder and keep 5.
-5. Refuse if the best score is too low.
-6. Ask Gemini to answer from those chunks, with citations.
-7. Log time per stage, tokens and estimated cost.
+## Ingestion
+
+```mermaid
+flowchart TD
+    A["HTML documentation page"] --> B["Convert to Markdown"]
+    B --> C["Split by headings"]
+    C --> D["Pack into chunks<br/>up to 450 tokens"]
+    D --> E["Add heading path and hash"]
+    E --> F{"Already stored?"}
+    F -->|"yes"| G["Keep"]
+    F -->|"no"| H["Embed and insert"]
+    E --> I["Delete chunks no longer on the page"]
+```
+
+- Code blocks and table rows are split only when a block is too big by itself.
+- Chunks in the same section overlap by up to 50 tokens of prose.
+- Tokens are counted with the embedding model's own tokenizer.
+- Ingesting the same page twice adds nothing.
+
+## Answering a question
+
+```mermaid
+flowchart TD
+    Q["Question"] --> EM["Embed"]
+    EM --> C{"Similar question cached?"}
+    C -->|"yes"| OUT["Return answer"]
+    C -->|"no"| V["Meaning search<br/>pgvector HNSW, top 20"]
+    C -->|"no"| W["Word search<br/>full-text GIN, top 20"]
+    V --> M["Reciprocal Rank Fusion"]
+    W --> M
+    M --> RR["Rerank 20, keep 5"]
+    RR --> T{"Best score at least 0.05?"}
+    T -->|"no"| NO["Refuse"]
+    T -->|"yes"| LLM["Gemini answers from the 5 chunks"]
+    LLM --> S{"Answer in the sources?"}
+    S -->|"no"| NO
+    S -->|"yes"| OK["Answer with citations,<br/>save to cache"]
+    OK --> OUT
+    NO --> OUT
+```
+
+Every request is logged with time per stage, tokens and estimated cost.
+
+A cached answer is reused only if the questions are very similar **and** share the
+same flags, numbers and words such as "include" or "exclude". The cache is ignored
+after the documents, models, prompt or threshold change, and expires in 24 hours.
+
+## Example
+
+Question: *how do I leave a table out of a dump?*
+
+> To leave a table out of a dump, you can use the following options:
+>
+> - `-T pattern` or `--exclude-table=pattern` to exclude any tables matching the pattern [1].
+> - `--exclude-table-and-children=pattern` to exclude the table matching the pattern as
+>   well as any partitions or inheritance child tables [3].
+
+The response also lists each cited source with its page and heading path. An
+off-topic question gets: *I couldn't find that in the documentation I have.*
+
+## Design decisions
+
+| Choice | Reason | Trade-off |
+|---|---|---|
+| One Postgres for everything | nothing to keep in sync | search shares resources with logging and cache |
+| `english` and `simple` text search | word variations and exact words | larger index |
+| Rank fusion, not score mixing | the two scores are on different scales | ignores how strong a match was |
+| Rerank only 20 candidates | the cross-encoder is slow | cannot recover a chunk the searches missed |
+| Plain HTTP to Gemini | every part of the request is visible | retries are written by hand |
 
 ## Evaluation
 
@@ -35,6 +103,19 @@ skipped when a page is ingested again.
 Meaning search alone did better than the full hybrid pipeline on this set. The
 reasons and the limits of these numbers are in
 [docs/FAILURE_ANALYSIS.md](docs/FAILURE_ANALYSIS.md).
+
+## Performance
+
+Single requests on a Windows laptop. These are not benchmarks.
+
+| Request | Total | Rerank | Gemini | Database search | Estimated cost |
+|---|---|---|---|---|---|
+| Normal | 3.8 s | 2.2 s | 1.6 s | 26 ms | $0.0009 |
+| Cache hit | 54-61 ms | - | - | - | $0 |
+| First after startup | 25.7 s | 3.7 s | 1.5 s | 24 ms | $0.0009 |
+
+The first request is slow mainly because the models are still loading. Cost is an
+estimate at paid-tier prices.
 
 ## Run it
 
@@ -66,6 +147,22 @@ Invoke-RestMethod http://localhost:8000/ask -Method Post -ContentType "applicati
 ```powershell
 uv run pytest                        # tests, needs the database running
 uv run python eval/run_retrieval.py  # retrieval scores, needs the documents loaded
+```
+
+## Project layout
+
+```text
+src/evalrag/
+  ingestion/    Markdown conversion, chunking, embedding, storage
+  retrieval/    hybrid search, rank fusion, reranker
+  generation/   prompt, Gemini client, semantic cache
+  telemetry/    query log and cost estimate
+  pipeline.py   one question from start to finish
+  main.py       API endpoints
+sql/            database schema
+eval/           test questions and scoring script
+tests/          automated tests
+docs/           failure analysis
 ```
 
 ## Limitations
