@@ -7,6 +7,7 @@ from evalrag.db import create_pool
 from evalrag.ingestion.embedder import embed_passages, embed_query
 from evalrag.ingestion.store import ingest_document
 from evalrag.ingestion.tokens import count_tokens
+from evalrag.retrieval.reranker import rerank_scores
 from evalrag.retrieval.search import hybrid_search
 
 
@@ -55,4 +56,6 @@ async def ingest(body: IngestRequest, request: Request):
 
 @app.post("/search")
 async def search(body: SearchRequest, request: Request):
-    return await hybrid_search(request.app.state.pool, body.query, embed_query, body.limit)
+    return await hybrid_search(
+        request.app.state.pool, body.query, embed_query, body.limit, rerank=rerank_scores
+    )

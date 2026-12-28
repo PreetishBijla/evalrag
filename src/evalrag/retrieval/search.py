@@ -1,4 +1,4 @@
-"""Hybrid search: meaning search and word search, merged with RRF."""
+"""Hybrid search: meaning search and word search, merged with RRF, then reranked."""
 import asyncio
 import re
 
@@ -6,7 +6,7 @@ from psycopg_pool import AsyncConnectionPool
 
 from evalrag.retrieval.fusion import rrf
 
-CANDIDATES = 20  # how many results each search contributes
+CANDIDATES = 20  # results from each search, and how many merged ones get reranked
 
 # Terms that must match as written: --flags, -F, and names_with_underscores.
 EXACT_TERM = re.compile(r"(?<![\w-])--?[A-Za-z][\w-]*|\b\w+_\w+\b")
@@ -42,7 +42,7 @@ async def _ids(conn, sql: str, params: dict) -> list[int]:
 
 
 async def hybrid_search(
-    pool: AsyncConnectionPool, query: str, embed_query, limit: int = 5
+    pool: AsyncConnectionPool, query: str, embed_query, limit: int = 5, rerank=None
 ) -> list[dict]:
     # Embed before borrowing a connection, and off the event loop.
     vector = await asyncio.to_thread(embed_query, query)
@@ -56,13 +56,20 @@ async def hybrid_search(
             KEYWORD_SQL,
             {"text": query, "terms": EXACT_TERM.findall(query), "n": CANDIDATES},
         )
-        best = rrf([by_meaning, by_words])[:limit]
+        candidates = rrf([by_meaning, by_words])[:CANDIDATES]
         cur = await conn.execute(
             "SELECT id, source_path, heading_path, content FROM chunks "
             "WHERE id = ANY(%s)",
-            (best,),
+            (candidates,),
         )
         rows = {row[0]: row for row in await cur.fetchall()}
+
+    found = [i for i in candidates if i in rows]  # a re-ingest may remove one
+    scores: dict[int, float] = {}
+    if rerank and found:  # slow, so no connection is held and it runs in a thread
+        values = await asyncio.to_thread(rerank, query, [rows[i][3] for i in found])
+        scores = dict(zip(found, values))
+        found.sort(key=scores.get, reverse=True)
 
     def position(ranking: list[int], chunk_id: int) -> int | None:
         return ranking.index(chunk_id) + 1 if chunk_id in ranking else None
@@ -75,7 +82,7 @@ async def hybrid_search(
             "content": rows[i][3],
             "meaning_position": position(by_meaning, i),
             "word_position": position(by_words, i),
+            "rerank_score": scores.get(i),
         }
-        for i in best
-        if i in rows  # a re-ingest may have removed it in between
+        for i in found[:limit]
     ]
