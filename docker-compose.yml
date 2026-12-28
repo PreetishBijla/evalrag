@@ -1,0 +1,19 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg17
+    environment:
+      POSTGRES_USER: evalrag
+      POSTGRES_PASSWORD: evalrag   # local development only
+      POSTGRES_DB: evalrag
+    ports:
+      - "127.0.0.1:5433:5432"      # 5433 avoids clashing with a native Windows Postgres
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./sql:/docker-entrypoint-initdb.d:ro   # runs only when the volume is empty
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U evalrag -d evalrag"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+volumes:
+  pgdata:
