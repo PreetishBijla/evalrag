@@ -4,9 +4,10 @@ from fastapi import FastAPI, Request
 from pydantic import BaseModel, ConfigDict, Field
 
 from evalrag.db import create_pool
-from evalrag.ingestion.embedder import embed_passages
+from evalrag.ingestion.embedder import embed_passages, embed_query
 from evalrag.ingestion.store import ingest_document
 from evalrag.ingestion.tokens import count_tokens
+from evalrag.retrieval.search import hybrid_search
 
 
 @asynccontextmanager
@@ -30,6 +31,13 @@ class IngestRequest(BaseModel):
     content: str = Field(min_length=1)
 
 
+class SearchRequest(BaseModel):
+    model_config = ConfigDict(strict=True, str_strip_whitespace=True)
+
+    query: str = Field(min_length=1, max_length=1000)
+    limit: int = Field(default=5, ge=1, le=20)
+
+
 @app.get("/health")
 async def health(request: Request):
     async with request.app.state.pool.connection() as conn:
@@ -43,3 +51,8 @@ async def ingest(body: IngestRequest, request: Request):
     return await ingest_document(
         request.app.state.pool, body.source_path, body.content, embed_passages, count_tokens
     )
+
+
+@app.post("/search")
+async def search(body: SearchRequest, request: Request):
+    return await hybrid_search(request.app.state.pool, body.query, embed_query, body.limit)
